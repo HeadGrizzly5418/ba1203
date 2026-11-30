@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101214">
+  <meta name="description" content="Приватный сервер Broken Arrow для сетевой игры с друзьями.">
+  <meta property="og:title" content="Broken Arrow · Приватный сервер">
+  <meta property="og:description" content="Сетевая игра с друзьями.">
+  <meta property="og:type" content="website">
+  <title>Broken Arrow · Приватный сервер</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23101214'/%3E%3Cpath d='M6 24 16 6l10 18-10-5z' fill='%23ff8754'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <dialog class="opening" id="opening" aria-label="Вступление">
+    <video class="opening-film" muted playsinline preload="none" aria-hidden="true"></video>
+    <div class="opening-title" aria-hidden="true">
+      <span class="opening-name">Broken Arrow</span>
+      <span class="opening-caption">Приватный сервер</span>
+    </div>
+    <button class="opening-skip" type="button" autofocus>Пропустить <span aria-hidden="true">»</span></button>
+  </dialog>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top" aria-label="Broken Arrow, начало страницы">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <strong>Broken Arrow</strong>
+      </a>
+      <nav class="nav" aria-label="Разделы сайта">
+        <a href="#about">О проекте</a>
+        <a href="#start">Как играть</a>
+        <a href="#join">Участвовать</a>
+        <a href="#faq">Вопросы</a>
+        <a href="#community" hidden>Сообщество</a>
+      </nav>
+      <div class="topbar-actions">
+        <button class="sound" type="button" aria-pressed="false" aria-label="Звук интерфейса" hidden>
+          <span class="sound-icon" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="sound-label">Звук</span>
+        </button>
+        <a class="button button-small" href="#download">Лаунчер <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img class="scene is-current" data-scene="rotor" src="media/rotor.webp" alt="" fetchpriority="high">
+        <img class="scene" data-scene="column" data-src="media/column.webp" alt="">
+        <img class="scene" data-scene="airbase" data-src="media/airbase.webp" alt="">
+        <video class="hero-video" muted loop playsinline preload="none" tabindex="-1"></video>
+      </div>
+      <div class="hero-content">
+        <p class="eyebrow"><span aria-hidden="true"></span>Приватный сервер</p>
+        <h1 id="hero-title">Broken<br><span>Arrow</span></h1>
+        <p class="hero-lead">Сетевая игра с друзьями.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#join">Участвовать <span class="action-icon" data-arrow="↓" aria-hidden="true"></span></a>
+          <a href="#start">Как играть</a>
+        </div>
+      </div>
+      <button class="video-control" type="button" aria-label="Приостановить видео" hidden>
+        <span aria-hidden="true"></span>
+      </button>
+    </section>
+
+    <div class="scene-panel" hidden aria-label="Кадры игры" role="group">
+      <button class="scene-choice" data-target="rotor" type="button" aria-pressed="true">
+        <img src="media/rotor-thumb.webp" alt="" width="240" height="135">
+        <span>В воздухе</span>
+      </button>
+      <button class="scene-choice" data-target="column" type="button" aria-pressed="false">
+        <img src="media/column-thumb.webp" alt="" width="240" height="135">
+        <span>На земле</span>
+      </button>
+      <button class="scene-choice" data-target="airbase" type="button" aria-pressed="false">
+        <img src="media/airbase-thumb.webp" alt="" width="240" height="135">
+        <span>Карта боя</span>
+      </button>
+    </div>
+
+    <section class="about reveal" id="about" aria-labelledby="about-title">
+      <div>
+        <h2 id="about-title">О проекте</h2>
+        <p>Приватный сервер Broken Arrow для совместной игры. Здесь можно собрать друзей в одном лобби и договориться о матче в Telegram.</p>
+        <p>Участие бесплатное. Проект развивает сообщество игроков.</p>
+      </div>
+      <img src="media/column.webp" width="928" height="524" loading="lazy" decoding="async" alt="Колонна техники на дороге в Broken Arrow">
+    </section>
+
+    <section class="start reveal" id="start" aria-labelledby="start-title">
+      <div class="start-copy">
+        <h2 id="start-title">Как играть</h2>
+        <p>Подойдёт Windows 10 или 11. Понадобится своя копия Broken Arrow <strong data-version>1.2.0.3</strong>.</p>
+      </div>
+      <ol class="steps">
+        <li><span aria-hidden="true">01</span> <div><a href="#join">Заполните анкету</a>. Пароль от сети пришлём на указанный email.</div></li>
+        <li><span aria-hidden="true">02</span> <div>Скачайте и установите <a href="https://www.radmin-vpn.com/ru/index.html" target="_blank" rel="noopener noreferrer">Radmin VPN</a>.</div></li>
+        <li><span aria-hidden="true">03</span> <div>Выберите «Присоединиться к сети» и введите <code class="network-name">BA_1203_server_1</code> и полученный пароль.</div></li>
+        <li><span aria-hidden="true">04</span> <div>Откройте <a href="#download">лаунчер</a>, выберите папку игры и нажмите «Играть».</div></li>
+      </ol>
+    </section>
+
+    <section class="join reveal" id="join" aria-labelledby="join-title">
+      <div class="join-copy">
+        <h2 id="join-title">Участвовать</h2>
+        <p>Заполните анкету и подтвердите подписку на Telegram-канал проекта.</p>
+        <p class="join-time">Обычное время ответа — <strong>от 5 минут до 1 часа</strong>.</p>
+      </div>
+      <form class="join-form" id="join-form" hidden>
+        <div class="join-fields">
+          <label>Имя
+            <input name="name" id="join-name" type="text" autocomplete="given-name" maxlength="70" required>
+          </label>
+          <label>Email
+            <input name="email" type="email" autocomplete="email" maxlength="254" required>
+          </label>
+        </div>
+        <label>Username в Telegram
+          <input name="telegram" type="text" autocomplete="off" autocapitalize="none" spellcheck="false"
+                 maxlength="33" pattern="@?[A-Za-z0-9_]{1,32}" placeholder="@player_name" required>
+        </label>
+        <label>Цели в проекте
+          <textarea name="goal" id="join-goal" rows="3" maxlength="400" required></textarea>
+        </label>
+        <div class="join-channel">
+          <a class="button button-small button-outline" id="join-channel-link" data-url="telegramUrl" hidden>Открыть Telegram-канал <span aria-hidden="true">↗</span></a>
+          <p class="muted" id="join-channel-status">Ссылка на канал появится здесь.</p>
+          <label class="join-check">
+            <input name="subscribed" type="checkbox" required>
+            <span>Подтверждаю подписку на канал проекта</span>
+          </label>
+        </div>
+        <div class="join-send">
+          <button class="button button-primary button-primary-send" type="submit"><span id="join-submit-label">Подготовить письмо</span> <span class="action-icon" data-arrow="↗" aria-hidden="true"></span></button>
+          <p class="muted" id="join-send-hint">Письмо можно открыть в почтовом приложении или скопировать.</p>
+          <p id="join-result" class="join-result" role="status"></p>
+        </div>
+        <div class="join-draft" id="join-draft" hidden>
+          <label>Текст анкеты для отправки
+            <textarea id="join-draft-body" rows="5" readonly></textarea>
+          </label>
+          <div class="join-draft-actions">
+            <button class="button button-small button-outline" type="button" id="join-copy">Копировать текст</button>
+            <a id="join-mailto">Открыть письмо</a>
+          </div>
+          <p class="muted">Если почтовое приложение не открылось, отправьте текст на <a data-contact href="mailto:hellper_ba_server@mail.ru">hellper_ba_server@mail.ru</a>.</p>
+        </div>
+      </form>
+      <noscript>
+        <p>Укажите в письме имя, email, @username в Telegram, цели в проекте и подтвердите подписку на канал. <a href="mailto:hellper_ba_server@mail.ru">Отправить анкету</a></p>
+      </noscript>
+    </section>
+
+    <section class="download reveal" id="download" aria-labelledby="download-title">
+      <div>
+        <h2 id="download-title">Лаунчер</h2>
+        <p class="muted" id="download-meta">Windows 10/11</p>
+      </div>
+      <div class="download-actions">
+        <a class="button button-primary" id="download-link" data-sound="launch" hidden>Скачать <span class="action-icon" data-arrow="↓" aria-hidden="true"></span></a>
+        <a class="button button-outline" id="mirror-link" data-sound="launch" download hidden>Зеркало <span aria-hidden="true">↗</span></a>
+        <p class="muted" id="download-status">Ссылка на скачивание пока не опубликована.</p>
+      </div>
+      <details class="archive-details" id="archive-details" hidden>
+        <summary>Контрольная сумма</summary>
+        <div class="checksum">
+          <code id="sha"></code>
+          <button type="button" class="button button-small button-outline" id="copy-sha">Копировать</button>
+        </div>
+      </details>
+    </section>
+
+    <section class="faq reveal" id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Вопросы</h2>
+      <div>
+        <details>
+          <summary>Игра входит в пакет?</summary>
+          <p>Пакет содержит лаунчер. Для игры понадобится собственная копия версии <strong data-version>1.2.0.3</strong>.</p>
+        </details>
+        <details>
+          <summary>Участие бесплатное?</summary>
+          <p>Да, участие бесплатное.</p>
+        </details>
+        <details>
+          <summary>Могу ли я играть с друзьями?</summary>
+          <p>Да. Запустите игру через лаунчер и соберитесь в одном лобби.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="community reveal" id="community" aria-labelledby="community-title" hidden>
+      <h2 id="community-title">Сообщество</h2>
+      <div class="community-links">
+        <a class="button button-outline" data-url="telegramUrl" hidden>Telegram <span aria-hidden="true">↗</span></a>
+        <a class="button button-outline" data-url="youtubeUrl" hidden>YouTube <span aria-hidden="true">↗</span></a>
+        <a class="button button-outline" data-url="tiktokUrl" hidden>TikTok <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <div>
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span><strong>Broken Arrow</strong></a>
+      <p>Независимый приватный сервер сообщества.</p>
+    </div>
+    <div class="footer-links">
+      <a href="#about">О проекте</a>
+      <a href="policy.html">Политика проекта</a>
+      <a data-url="donationUrl" hidden>Поддержать проект</a>
+    </div>
+  </footer>
+  <div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
