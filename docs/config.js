@@ -6,6 +6,7 @@ window.SITE_CONFIG = {
   archiveSize: "",
   sha256: "",
   telegramUrl: "https://t.me/+eF02rcuDfbNlZWEy",
+  githubUrl: "https://github.com/HeadGrizzly5418/ba1203",
   youtubeUrl: "",
   tiktokUrl: "",
   donationUrl: "",

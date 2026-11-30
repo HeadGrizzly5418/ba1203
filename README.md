@@ -6,7 +6,7 @@
 
 Независимый проект сообщества для совместной игры в Broken Arrow. Собирайтесь с друзьями в одном лобби, договаривайтесь о матчах в Telegram и играйте бесплатно.
 
-[Сайт проекта](https://princesbastion.github.io/ba1203/) · [Скачать лаунчер](https://drive.google.com/drive/folders/1n2gL2vSbYOuAgTVbQ7tS_rrrmK0F_7mm?usp=sharing) · [Telegram-канал](https://t.me/+eF02rcuDfbNlZWEy)
+[Сайт проекта](https://headgrizzly5418.github.io/ba1203/) · [Анкета](https://headgrizzly5418.github.io/ba1203/#join) · [Скачать лаунчер](https://drive.google.com/drive/folders/1n2gL2vSbYOuAgTVbQ7tS_rrrmK0F_7mm?usp=sharing) · [Telegram-канал](https://t.me/+eF02rcuDfbNlZWEy)
 
 ## Как подключиться
 
@@ -24,4 +24,4 @@
 
 Если нужна помощь, опишите проблему и приложите скриншот ошибки. [Написать проекту](mailto:hellper_ba_server@mail.ru)
 
-[Политика проекта](https://princesbastion.github.io/ba1203/policy.html)
+[Политика проекта](https://headgrizzly5418.github.io/ba1203/policy.html)
